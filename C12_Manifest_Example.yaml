@@ -1,0 +1,19 @@
+# Fictional microservice manifest for the VeloraConnect platform (Chapter 12).
+# Read by the SAP LeanIX CI/CD integration to create or update the microservice fact sheet.
+# Check the manifest schema of your release; field names here follow the book's example.
+id: velora-device-registry-service
+name: device-registry-service
+description: Registers connected compressors and pumps and stores their device configuration.
+self: https://git.velora.example/connect/device-registry-service
+owner: veloraconnect-devices@velora.example
+team: VeloraConnect Devices
+application: VeloraConnect          # parent business application
+lifecycle: active
+links:
+  - name: Runbook
+    url: https://wiki.velora.example/connect/device-registry/runbook
+  - name: API documentation
+    url: https://api.velora.example/docs/device-registry
+tags:
+  - Connected Service
+  - Java
