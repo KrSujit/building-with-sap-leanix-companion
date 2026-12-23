@@ -1,4 +1,4 @@
-# Fictional microservice manifest for the VeloraConnect platform (Chapter 12).
+# Fictional microservice manifest for the VeloraConnect platform (Chapter 14).
 # Read by the SAP LeanIX CI/CD integration to create or update the microservice fact sheet.
 # Check the manifest schema of your release; field names here follow the book's example.
 id: velora-device-registry-service

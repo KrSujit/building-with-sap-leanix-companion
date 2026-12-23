@@ -5,7 +5,7 @@ All companies, people, systems, numbers, and identifiers in this file are fictio
 ## Contents
 
 - `SKILL.md`: the skill (procedure and answer format)
-- `Test_Set.xlsx`: 20 test questions with expected answers (3 wrong in the first round, Chapter 18)
+- `Test_Set.xlsx`: 20 test questions with expected answers (3 wrong in the first round, Chapter 21)
 
 ## Installing
 

@@ -7,7 +7,7 @@ description: Use when someone asks what is affected if an application, IT compon
 
 All companies, people, systems, numbers, and identifiers in this file are fictional and belong to the Velora Group story in "Building with SAP LeanIX".
 
-Owner: Lukas Brandt (EA team). Registered as an AI agent in the workspace (Chapter 18).
+Owner: Lukas Brandt (EA team). Registered as an AI agent in the workspace (Chapter 21).
 
 ## Procedure
 
