@@ -2,7 +2,7 @@
 
 All companies, people, systems, numbers, and identifiers in this file are fictional and belong to the Velora Group story in "Building with SAP LeanIX".
 
-These are the logic and test values behind Velora's two calculations (Chapter 10). Adapt the syntax to the calculation editor and technical reference of your release.
+These are the logic and test values behind Velora's two calculations (Chapter 12). Adapt the syntax to the calculation editor and technical reference of your release.
 
 ## 1. Total cost of ownership (TCO)
 
@@ -31,7 +31,7 @@ else if functionalFit <  appropriate and technicalFit >= appropriate -> Tolerate
 else -> Eliminate
 ```
 
-Result at Month 4: Invest 78, Migrate 46, Tolerate 61, Eliminate 41, no suggestion 12. The suggestion is an input to the owner sessions in Chapter 11, not a decision.
+Result at Month 4: Invest 113, Migrate 66, Tolerate 6, Eliminate 41, no suggestion 12 (Table 12.4). The suggestion is an input to the owner sessions in Chapter 12, not a decision.
 
 | Functional fit | Technical fit | Expected suggestion |
 |---|---|---|
